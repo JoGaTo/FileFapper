@@ -112,6 +112,8 @@ The 50 profiles below are included in the app. A profile identifies a supported 
 | [Rule34 AI Art](https://rule34ai.art/) | — | — |
 | [Rule34.us](https://rule34.us/) | — | — |
 | [Rule34 Scroller](https://rule34.pw/) | — | — |
+
+There are more added, just check the info on any future Releases
 <!-- SITE-CATALOG-END -->
 
 ## Build from source
